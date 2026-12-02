@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Name</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #ffffff;
+      color: #111111;
+      max-width: 640px;
+      margin: 5rem auto;
+      padding: 0 1.5rem;
+      line-height: 1.6;
+      animation: fadeIn 0.8s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header {
+      margin-bottom: 4rem;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      color: #666666;
+      font-size: 1rem;
+    }
+
+    h2 {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #888888;
+      margin-bottom: 1.5rem;
+    }
+
+    .projects {
+      list-style: none;
+      margin-bottom: 4.5rem;
+      border-top: 1px solid #eeeeee;
+    }
+
+    .projects li {
+      border-bottom: 1px solid #eeeeee;
+    }
+
+    .projects a {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 1.1rem 0;
+      text-decoration: none;
+      color: #111111;
+      transition: transform 0.25s ease, color 0.25s ease;
+    }
+
+    .projects a:hover {
+      transform: translateX(6px);
+      color: #000000;
+    }
+
+    .project-desc {
+      color: #777777;
+      font-size: 0.9rem;
+    }
+
+    footer {
+      border-top: 1px solid #111111;
+      padding-top: 2rem;
+    }
+
+    .contacts {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .contacts a {
+      position: relative;
+      text-decoration: none;
+      color: #111111;
+      font-weight: 500;
+      padding-bottom: 2px;
+    }
+
+    .contacts a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 1px;
+      background: #111111;
+      transition: width 0.3s ease;
+    }
+
+    .contacts a:hover::after {
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Alex Mercer</h1>
+    <p class="subtitle">Minimalist developer &amp; systems enthusiast.</p>
+  </header>
+
+  <main>
+    <h2>Selected Work</h2>
+    <ul class="projects">
+      <li>
+        <a href="#">
+          <span>qqqwm</span>
+          <span class="project-desc">quick, quiet, quality window manager in C</span>
+        </a>
+      </li>
+      <li>
+        <a href="#">
+          <span>leakfinder</span>
+          <span class="project-desc">simple secret scanner for source code in Python</span>
+        </a>
+      </li>
+    </ul>
+  </main>
+
+  <footer>
+    <h2>Contact</h2>
+    <div class="contacts">
+      <a href="mailto:nosayyy@gmail.com">Email</a>
+      <a href="https://github.com/nosayyy" target="_blank" rel="noreferrer">GitHub</a>
+      <a href="https://t.me/nosayyy" target="_blank" rel="noreferrer">Telegram</a>
+    </div>
+  </footer>
+
+</body>
+</html>
